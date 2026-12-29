@@ -1,5 +1,5 @@
 ---
-name: 작업 요청
+name: Task
 about: 기능 개발·버그·설정 작업
 title: "[feat] "
 labels: ""
