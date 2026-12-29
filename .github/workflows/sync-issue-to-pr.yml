@@ -2,7 +2,7 @@
 name: Sync Issue to PR
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, edited, reopened]
 
 permissions:
