@@ -1,0 +1,39 @@
+name: '📁 Rename Request'
+description: '파일 및 폴더 이름을 변경합니다.'
+title: '[rename] '
+labels: ['rename']
+body:
+  - type: textarea
+    id: before
+    attributes:
+      label: '변경 전'
+      description: '기존 파일 또는 폴더 경로를 작성해 주세요.'
+    validations:
+      required: true
+
+  - type: textarea
+    id: after
+    attributes:
+      label: '변경 후'
+      description: '변경할 파일 또는 폴더 경로를 작성해 주세요.'
+    validations:
+      required: true
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: '✅ 할 일'
+      description: '작업을 세부 단위로 나누어 작성해 주세요.'
+      placeholder: '- [ ] 작업 내용'
+    validations:
+      required: true
+
+  - type: input
+    id: deadline
+    attributes:
+      label: '📅 마감'
+      description: '작업 완료 예정일을 작성해 주세요.'
+      placeholder: 'YYYY-MM-DD'
+    validations:
+      required: true
+

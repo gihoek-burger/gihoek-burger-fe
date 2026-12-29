@@ -1,0 +1,39 @@
+name: '📝 Docs Request'
+description: '프로젝트 문서를 작성하거나 수정합니다.'
+title: '[docs] '
+labels: ['docs']
+body:
+  - type: textarea
+    id: work
+    attributes:
+      label: '📝 작업 내용'
+      description: '수행할 작업을 구체적으로 작성해 주세요.'
+    validations:
+      required: true
+
+  - type: input
+    id: document
+    attributes:
+      label: '📄 대상 문서'
+      description: '수정할 문서의 이름 또는 경로를 작성해 주세요.'
+    validations:
+      required: false
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: '✅ 할 일'
+      description: '작업을 세부 단위로 나누어 작성해 주세요.'
+      placeholder: '- [ ] 작업 내용'
+    validations:
+      required: true
+
+  - type: input
+    id: deadline
+    attributes:
+      label: '📅 마감'
+      description: '작업 완료 예정일을 작성해 주세요.'
+      placeholder: 'YYYY-MM-DD'
+    validations:
+      required: true
+
