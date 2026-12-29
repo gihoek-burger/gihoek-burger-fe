@@ -1,0 +1,56 @@
+name: '🐞 BugFix Report'
+description: '예상과 다른 동작, 오류, 예외 상황을 보고합니다.'
+title: '[fix] '
+labels: ['fix']
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: '🔎 버그 재현 방법'
+      description: '오류가 발생하는 과정을 순서대로 작성해 주세요.'
+      placeholder: '1. 접근 경로'
+    validations:
+      required: true
+
+  - type: textarea
+    id: behavior
+    attributes:
+      label: '🎯 기대 동작 및 실제 동작'
+      description: '기대했던 동작과 실제 발생한 동작을 작성해 주세요.'
+    validations:
+      required: true
+
+  - type: input
+    id: specification
+    attributes:
+      label: '🔗 기능명세서 ID'
+      description: '관련 기능명세서 ID를 작성해 주세요.'
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: '📸 스크린샷'
+      description: '필요한 경우 오류 화면을 첨부해 주세요.'
+    validations:
+      required: false
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: '✅ 할 일'
+      description: '작업을 세부 단위로 나누어 작성해 주세요.'
+      placeholder: '- [ ] 작업 내용'
+    validations:
+      required: true
+
+  - type: input
+    id: deadline
+    attributes:
+      label: '📅 마감'
+      description: '작업 완료 예정일을 작성해 주세요.'
+      placeholder: 'YYYY-MM-DD'
+    validations:
+      required: true
+

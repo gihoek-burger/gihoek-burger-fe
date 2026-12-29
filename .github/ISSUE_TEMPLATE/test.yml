@@ -1,0 +1,47 @@
+name: '🧪 Test Request'
+description: '테스트 코드를 작성하거나 수정합니다.'
+title: '[test] '
+labels: ['test']
+body:
+  - type: textarea
+    id: target
+    attributes:
+      label: '🎯 테스트 대상'
+      description: '테스트할 기능 또는 컴포넌트를 작성해 주세요.'
+    validations:
+      required: true
+
+  - type: textarea
+    id: scenario
+    attributes:
+      label: '🔍 테스트 시나리오'
+      description: '검증할 동작과 테스트 조건을 작성해 주세요.'
+    validations:
+      required: true
+
+  - type: input
+    id: specification
+    attributes:
+      label: '🔗 기능명세서 ID'
+      description: '관련 기능명세서 ID를 작성해 주세요.'
+    validations:
+      required: false
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: '✅ 할 일'
+      description: '작업을 세부 단위로 나누어 작성해 주세요.'
+      placeholder: '- [ ] 작업 내용'
+    validations:
+      required: true
+
+  - type: input
+    id: deadline
+    attributes:
+      label: '📅 마감'
+      description: '작업 완료 예정일을 작성해 주세요.'
+      placeholder: 'YYYY-MM-DD'
+    validations:
+      required: true
+

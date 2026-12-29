@@ -1,0 +1,47 @@
+name: '🎨 Design Request'
+description: 'UI 및 디자인을 구현하거나 수정합니다.'
+title: '[design] '
+labels: ['design']
+body:
+  - type: textarea
+    id: work
+    attributes:
+      label: '📝 작업 내용'
+      description: '수행할 작업을 구체적으로 작성해 주세요.'
+    validations:
+      required: true
+
+  - type: input
+    id: figma
+    attributes:
+      label: '🎨 Figma 링크'
+      description: '관련 디자인 링크를 첨부해 주세요.'
+    validations:
+      required: false
+
+  - type: input
+    id: specification
+    attributes:
+      label: '🔗 기능명세서 ID'
+      description: '관련 기능명세서 ID를 작성해 주세요.'
+    validations:
+      required: false
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: '✅ 할 일'
+      description: '작업을 세부 단위로 나누어 작성해 주세요.'
+      placeholder: '- [ ] 작업 내용'
+    validations:
+      required: true
+
+  - type: input
+    id: deadline
+    attributes:
+      label: '📅 마감'
+      description: '작업 완료 예정일을 작성해 주세요.'
+      placeholder: 'YYYY-MM-DD'
+    validations:
+      required: true
+

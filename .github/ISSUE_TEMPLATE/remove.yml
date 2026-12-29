@@ -1,0 +1,31 @@
+name: '🗑️ Remove Request'
+description: '불필요한 코드 및 파일을 삭제합니다.'
+title: '[remove] '
+labels: ['remove']
+body:
+  - type: textarea
+    id: target
+    attributes:
+      label: '📝 삭제 대상 및 이유'
+      description: '삭제할 파일 또는 코드와 삭제 이유를 작성해 주세요.'
+    validations:
+      required: true
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: '✅ 할 일'
+      description: '작업을 세부 단위로 나누어 작성해 주세요.'
+      placeholder: '- [ ] 작업 내용'
+    validations:
+      required: true
+
+  - type: input
+    id: deadline
+    attributes:
+      label: '📅 마감'
+      description: '작업 완료 예정일을 작성해 주세요.'
+      placeholder: 'YYYY-MM-DD'
+    validations:
+      required: true
+
